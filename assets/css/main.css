@@ -2336,6 +2336,10 @@ img.old {
 .tracking-wider {
   letter-spacing: 0.05em;
 }
+.text-\[\#EC2C22\] {
+  --tw-text-opacity: 1;
+  color: rgb(236 44 34 / var(--tw-text-opacity));
+}
 .text-amber-800 {
   --tw-text-opacity: 1;
   color: rgb(146 64 14 / var(--tw-text-opacity));
@@ -2396,17 +2400,9 @@ img.old {
   --tw-text-opacity: 1;
   color: rgb(99 102 241 / var(--tw-text-opacity));
 }
-.text-pink-500 {
-  --tw-text-opacity: 1;
-  color: rgb(236 72 153 / var(--tw-text-opacity));
-}
 .text-red-500 {
   --tw-text-opacity: 1;
   color: rgb(239 68 68 / var(--tw-text-opacity));
-}
-.text-red-600 {
-  --tw-text-opacity: 1;
-  color: rgb(220 38 38 / var(--tw-text-opacity));
 }
 .text-red-800 {
   --tw-text-opacity: 1;
