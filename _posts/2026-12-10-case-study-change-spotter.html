@@ -1,0 +1,49 @@
+---
+layout: post
+date: 2026-12-10 09:00:00 -0600
+category: case_study
+title: "Keeping the Quality Bar When AI Writes the UI"
+summary: Built Spotter, an automated design quality gate for AI-generated UI, and a one-file-per-experiment workflow. Both spread to other teams without a launch.
+role: Product Designer
+year: 2026
+team: Product Designer, PM, Engineering Lead, Squad Engineers
+responsibility: Tool design and build, Design system governance, Workflow design, AI-assisted prototyping
+permalink: /change-spotter.html
+eyebrow: "Change.org · Design Systems · 2026"
+lede: "Our squad moved fast, and more of our UI came from engineers and AI tools. I built the systems that kept that speed from turning into drift."
+hero_image: /assets/images/change/spotter-hero.svg
+hero_alt: "A Spotter report flagging issues on a generated screen"
+stats:
+  - value: "37"
+    label: "Automated accessibility and design system checks"
+  - value: "3 inputs"
+    label: "Checks code, design files and screenshots"
+  - value: "2+ teams"
+    label: "Adopted the tools beyond my squad"
+problem: "Engineers and AI tools were producing much of the UI on one-week sprints. Quality varied, and tickets, designs and prototypes kept drifting apart."
+role_detail: "Pitched and built Spotter. Co-created the experiment.md workflow with my PM and added the naming conventions that keep it in sync."
+result: "The growth team ran on Spotter, another team extended it, and a sister squad adopted the shared-repo workflow."
+insight: "Automate the objective checks so people can spend their review time on judgment."
+steps:
+  - title: "Spotter: a quality gate"
+    body: "Spotter checks AI-generated output against the design system with 37 checks for accessibility and on-system use. It reads code, design files and screenshots."
+    image: /assets/images/change/spotter-modes.svg
+    image_alt: "Diagram of Spotter's Eval and Helper modes"
+    caption: "Eval gives a read-only verdict. Helper applies fixes, then reports what's left."
+  - title: "Share it early"
+    body: "I posted the work-in-progress board, open questions included, to the wider design team instead of waiting for a polished launch."
+  - title: "experiment.md: one source of truth"
+    body: "One file per test holds the hypothesis, metrics, variants, prototype link and handoff. Revisions (R1, R2) are rounds and Versions (V1, V2) are arms, so files, tickets and designs stay in step."
+    image: /assets/images/change/spotter-experiment-md.svg
+    image_alt: "Anatomy of an experiment.md file"
+    caption: "Anatomy of an experiment.md file."
+learnings:
+  - title: "Tools spread by fixing pain"
+    body: "Neither tool had a launch. Other teams found them because they solved problems they already had."
+  - title: "Design systems should work without a designer"
+    body: "Spotter makes it safe for engineers to own low-design-need work end to end."
+  - title: "Next is teaching"
+    body: "The work left is spreading the practice, not building more tools."
+---
+
+{% include condensed-case-study.html %}
