@@ -10,7 +10,7 @@ eyebrow: "Envoy · Mobile"
 lede: "When COVID-19 hit, nobody wanted to touch a shared kiosk. We redesigned Envoy's mobile app so people could sign in to the office without touching anything."
 hero_image: https://ktportfolio.sirv.com/img/invite-signin.png?profile=portfolio
 hero_alt: "Several steps of the Envoy invite and sign-in flow"
-role: Product Designer / PM
+role: Product Designer
 year: "2019 – 2020"
 team: "2 engineers"
 scope: "Envoy mobile app, iOS and Android"
