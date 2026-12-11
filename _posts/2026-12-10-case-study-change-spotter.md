@@ -2,7 +2,7 @@
 layout: case-study
 date: 2026-12-10 09:01:00 -0600
 category: case_study
-published: false  # hidden until visuals are ready; set to true to turn back on
+published: false  # Change.org work is kept out of the portfolio for now; set to true to publish
 company: Change.org
 title: "Keeping the Quality Bar When AI Writes the UI"
 summary: Built Spotter, an automated design quality gate for AI-generated UI, and a one-file-per-experiment workflow. Both spread to other teams without a launch.
