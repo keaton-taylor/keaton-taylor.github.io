@@ -9,8 +9,8 @@ summary: Designed how Change.org surfaces fast-rising petitions across the homep
 permalink: /change-spiking-petitions.html
 eyebrow: "Change.org · Supporter Growth"
 lede: "When a petition takes off after a news moment, more people should find it. The hard part was showing it in a way that added signatures instead of pulling them from the petition someone came to sign."
-hero_image: /assets/images/change/spiking-hero.svg
-hero_alt: "A homepage card featuring the petition that's spiking right now"
+hero_image: /assets/images/change/spiking-hero.webp
+hero_alt: "The #1 petition in your country card, in a wide desktop layout and a stacked mobile layout"
 role: Lead Product Designer
 year: "Sep – Dec 2026"
 team: "PM, engineering lead, squad engineers"
@@ -51,7 +51,7 @@ Intent beats interruption. Show a spike where people are already browsing, and i
 
 I started with eleven distinct directions, then stress-tested the card against long titles, missing photos and different markets. Only then did I bring a single pick. Earlier feedback from my PM was that I brought options without selling one. This time I brought the full spread and a clear recommendation, and the team moved on it.
 
-{% include figure.html src="/assets/images/change/spiking-directions.svg" alt="A grid of eleven design directions for the spiking petition card" caption="Directions A–K before narrowing to one." %}
+{% include figure.html src="/assets/images/change/spiking-directions.webp" alt="Six sibling-card variants from directions A to C, each pairing a related petition with a different reason it is shown" caption="Directions A–C, a slice of the eleven (A–K) I explored before narrowing to one." %}
 
 ### Interruptions moved signers
 
@@ -67,7 +67,7 @@ Instead of adding a step, the spike became one card in a carousel people already
 
 On the homepage, featuring one spiking petition lifted signatures on that petition by about 50%, and signatures on any petition by almost 16%. That's net new. The next round turned my card into a carousel across eight markets.
 
-{% include figure.html src="/assets/images/change/spiking-carousel.svg" alt="The spiking petition as a card in the post-sign carousel" caption="The spiking card in the post-sign carousel, built from my prototype." %}
+{% include figure.html src="/assets/images/change/spiking-carousel.webp" alt="The post-sign carousel with a trending card, next to the sibling card that explains why it is shown" caption="The spiking card in the post-sign carousel, built from my prototype." %}
 
 ## Outcomes
 

@@ -10,7 +10,7 @@ permalink: /change-spotter.html
 eyebrow: "Change.org · Design Systems & Practice"
 lede: "Our squad moved fast, and more of our UI came from engineers and AI tools. I built the systems that kept that speed from turning into drift, and other teams picked them up on their own."
 hero_image: /assets/images/change/spotter-hero.svg
-hero_alt: "A Spotter report flagging issues on a generated screen"
+hero_alt: "Diagram: one shared rulebook feeds both the AI's generation-time steering and Spotter, an independent quality gate"
 role: Lead Product Designer
 year: "Jun – Dec 2026"
 team: "Me, with my PM and engineers as first users"
@@ -64,7 +64,6 @@ I posted the work-in-progress board, open questions included, to the wider desig
 
 With my PM, I built a set of skills that make one file the spine of every experiment: the hypothesis, metrics, variants, prototype link and engineering handoff. I added the conventions that keep files, tickets and designs in step: a Revision (R1, R2) is a round of a test, and a Version (V1, V2) is an arm within it. When a test changes, the file changes first.
 
-{% include figure.html src="/assets/images/change/spotter-experiment-md.svg" alt="Anatomy of an experiment.md file" caption="Anatomy of an experiment.md file." %}
 
 ## Outcomes
 

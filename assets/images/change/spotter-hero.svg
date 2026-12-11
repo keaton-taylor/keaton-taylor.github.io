@@ -1,7 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Placeholder: Hero: Spotter report on a sample screen">
-  <rect width="1600" height="900" fill="#f3f4f6"/>
-  <rect x="24" y="24" width="1552" height="852" fill="none" stroke="#d1d5db" stroke-width="4" stroke-dasharray="16 12" rx="24"/>
-  <text x="800" y="420" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#6b7280">Image placeholder</text>
-  <text x="800" y="490" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="32" fill="#9ca3af">Hero: Spotter report on a sample screen</text>
-  <text x="800" y="550" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#9ca3af">assets/images/change/spotter-hero.svg</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Diagram: a shared rulebook feeds both generation-time steering and Spotter, an independent quality gate">
+<rect width="1600" height="900" fill="#F4F3EF"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="500" y="150" width="600" height="150" rx="40" fill="#BFE3FF" stroke="#1F2937" stroke-width="3"/>
+<text x="800" y="215" font-size="34" font-weight="700" fill="#111827">Shared rulebook</text>
+<text x="800" y="258" font-size="24" fill="#374151">Design tokens · component map · kill list</text>
+<path d="M500 225 H420 V560" fill="none" stroke="#1F2937" stroke-width="3"/>
+<path d="M1100 225 H1180 V560" fill="none" stroke="#1F2937" stroke-width="3"/>
+<path d="M405 545 L420 570 L435 545" fill="none" stroke="#1F2937" stroke-width="3"/>
+<path d="M1165 545 L1180 570 L1195 545" fill="none" stroke="#1F2937" stroke-width="3"/>
+<text x="330" y="400" font-size="24" fill="#4B5563">“avoid these”</text>
+<text x="1275" y="400" font-size="24" fill="#4B5563">“fail these”</text>
+<rect x="190" y="580" width="460" height="150" rx="40" fill="#FFD9B3" stroke="#1F2937" stroke-width="3"/>
+<text x="420" y="645" font-size="30" font-weight="700" fill="#111827">Generation-time steering</text>
+<text x="420" y="688" font-size="22" fill="#374151">Guides the AI while it builds</text>
+<rect x="950" y="580" width="460" height="150" rx="40" fill="#DCCBFF" stroke="#1F2937" stroke-width="3"/>
+<text x="1180" y="645" font-size="30" font-weight="700" fill="#111827">Spotter</text>
+<text x="1180" y="688" font-size="22" fill="#374151">Independent gate, separate pass</text>
+<text x="800" y="810" font-size="24" fill="#4B5563">One source of truth, read by both: steering prevents drift, Spotter catches what gets through.</text>
+</g>
 </svg>

@@ -9,8 +9,8 @@ summary: Matched Change.org's post-sign share button to the app someone arrived 
 permalink: /change-channel-aware-share.html
 eyebrow: "Change.org · Supporter Growth"
 lede: "If you came to a petition from a WhatsApp message, you probably want to send it back to WhatsApp. We made that the obvious next step, and it shipped to every Facebook and WhatsApp visitor worldwide."
-hero_image: /assets/images/change/channel-aware-hero.svg
-hero_alt: "The post-sign share step with Share on WhatsApp as the primary button"
+hero_image: /assets/images/change/channel-aware-hero.webp
+hero_alt: "Three versions of the post-sign share sheet: the control with Copy link, Share to WhatsApp as the primary button, and Share to Facebook as the primary button"
 role: Lead Product Designer
 year: "Jul – Oct 2026"
 team: "PM, engineering lead, squad engineers"
@@ -52,13 +52,13 @@ The first version made Send on WhatsApp the primary button and pulled WhatsApp o
 
 When the full results matured, the story changed. Total sharing was up slightly, and copy link dropped by almost a fifth. Those shares moved into other channels, which recruit new signers far better than a pasted link. The test had won by accident, through a shift in where people shared rather than more sharing.
 
-{% include figure.html src="/assets/images/change/channel-aware-r1.svg" alt="Round 1: control and WhatsApp-primary variants" caption="Round 1: control vs. WhatsApp as the primary action." %}
+{% include figure.html src="/assets/images/change/channel-aware-r1.webp" alt="Two share sheets side by side: the control with Copy link as the primary button, and a variant with Share to WhatsApp as the primary button" caption="Round 1: control vs. WhatsApp as the primary action." %}
 
 ### Round 2: building the accident on purpose
 
 For round two I kept the familiar grid intact, raised the arrival channel to a primary button and demoted copy link. The shift was now the design, not a side effect. Both channels won: WhatsApp lifted new signers per viewer by about 7%, and Facebook by 11–19%.
 
-{% include figure.html src="/assets/images/change/channel-aware-r2.svg" alt="Round 2: Facebook and WhatsApp variants side by side" caption="Round 2: the channel-aware button for Facebook and WhatsApp." %}
+{% include figure.html src="/assets/images/change/channel-aware-r2.webp" alt="Four round-two share sheets with different placements of the primary channel button and icon grid, ending with Share to Facebook as the primary button" caption="Round 2: layout and placement variants, and the same channel-aware button for Facebook." %}
 
 ### Knowing where to stop
 

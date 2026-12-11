@@ -2,7 +2,7 @@
     company_name: "Change.org"
     hidden: true  # set to false (or remove) to show this card again
     permalink: "/change-channel-aware-share.html"
-    image_src: "assets/images/change/channel-aware-hero.svg"
+    image_src: "assets/images/change/channel-aware-hero.webp"
     image_alt: "The post-sign share step with Share on WhatsApp as the primary button."
     logo_src: "assets/images/change/logo.svg"
 
@@ -10,7 +10,7 @@
     company_name: "Change.org"
     hidden: true  # set to false (or remove) to show this card again
     permalink: "/change-spiking-petitions.html"
-    image_src: "assets/images/change/spiking-hero.svg"
+    image_src: "assets/images/change/spiking-hero.webp"
     image_alt: "A homepage card featuring the petition that's spiking right now."
     logo_src: "assets/images/change/logo.svg"
 
