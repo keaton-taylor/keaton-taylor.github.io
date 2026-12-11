@@ -2,6 +2,7 @@
 layout: case-study
 date: 2026-12-10 09:02:00 -0600
 category: case_study
+published: false  # hidden until visuals are ready; set to true to turn back on
 company: Change.org
 title: "Spotlighting the Petition That's Spiking"
 summary: Designed how Change.org surfaces fast-rising petitions across the homepage, post-sign flow and petition page. Placements where people already browse added signatures; interruptions only moved them.

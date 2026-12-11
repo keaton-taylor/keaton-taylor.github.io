@@ -2,6 +2,7 @@
 layout: case-study
 date: 2026-12-10 09:03:00 -0600
 category: case_study
+published: false  # hidden until visuals are ready; set to true to turn back on
 company: Change.org
 title: "Meeting Sharers Where They Already Are"
 summary: Matched Change.org's post-sign share button to the app someone arrived from. Facebook and WhatsApp versions shipped globally and lifted sharing on both channels.

@@ -1,5 +1,6 @@
   - title: "Meeting Sharers Where They Already Are"
     company_name: "Change.org"
+    hidden: true  # set to false (or remove) to show this card again
     permalink: "/change-channel-aware-share.html"
     image_src: "assets/images/change/channel-aware-hero.svg"
     image_alt: "The post-sign share step with Share on WhatsApp as the primary button."
@@ -7,6 +8,7 @@
 
   - title: "Spotlighting the Petition That's Spiking"
     company_name: "Change.org"
+    hidden: true  # set to false (or remove) to show this card again
     permalink: "/change-spiking-petitions.html"
     image_src: "assets/images/change/spiking-hero.svg"
     image_alt: "A homepage card featuring the petition that's spiking right now."
@@ -14,6 +16,7 @@
 
   - title: "Keeping the Quality Bar When AI Writes the UI"
     company_name: "Change.org"
+    hidden: true  # set to false (or remove) to show this card again
     permalink: "/change-spotter.html"
     image_src: "assets/images/change/spotter-hero.svg"
     image_alt: "A Spotter report flagging issues on a generated screen."

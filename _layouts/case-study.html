@@ -58,7 +58,7 @@
       {{ content }}
     </div>
 
-    {% assign others = site.data.casestudies | where_exp: "c", "c.permalink != page.permalink" | where_exp: "c", "c.coming_soon != true" %}
+    {% assign others = site.data.casestudies | where_exp: "c", "c.permalink != page.permalink" | where_exp: "c", "c.coming_soon != true" | where_exp: "c", "c.hidden != true" %}
     {% assign same = others | where: "company_name", page.company %}
     {% assign rest = others | where_exp: "c", "c.company_name != page.company" %}
     {% assign related = same | concat: rest %}
