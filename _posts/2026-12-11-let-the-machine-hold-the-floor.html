@@ -1,0 +1,49 @@
+---
+layout: blog
+title: "Let the Machine Hold the Floor"
+category: blog
+kicker: "Quick Thought - Winter 2026"
+permalink: /let-the-machine-hold-the-floor.html
+published: false
+---
+
+<!-- DRAFT: needs a header image. Add image + image_alt to the front matter and an <img> like the other posts. -->
+
+<section class="mx-auto mb-24 prose px-4 md:px-6">
+  <div class="mb-8">
+    <div class="not-prose">
+      <p class="text-sm text-slate-500 mb-2">{{ page.kicker }}</p>
+      <h1 class="text-3xl md:text-5xl font-bold !leading-tight">{{ page.title }}</h1>
+    </div>
+  </div>
+
+  <div class="prose prose-slate">
+    <p>This year a lot of the UI our teams shipped wasn't drawn by a designer. Engineers built it. AI tools built it. Sometimes both, in an afternoon.</p>
+
+    <p>That's good. It's what we wanted. One-week experiments don't leave room for a design pass on every screen.</p>
+
+    <p>But we started to see quality wobble. A button off-system here. A contrast ratio that failed there. Nothing dramatic. Just the slow drift I've written about before, now moving at machine speed.</p>
+
+    <p>The obvious fix was a designer. Review every screen by hand. Catch it all before it ships.</p>
+
+    <p>That fix doesn't scale, and it quietly turns the designer into the bottleneck the new workflow was built to remove. No heroes.</p>
+
+    <p>So we split the problem in two.</p>
+
+    <p>Some questions have right answers. Is the contrast high enough. Is this the right token. Is this the component we already have. Those are the floor.</p>
+
+    <p>Other questions don't. Does this tell the right story. Is this the moment to ask for more. Does it feel like us. Those are the ceiling.</p>
+
+    <p>I built a tool to check the floor automatically, shaped around the problems we kept hitting. It reads code, design files, and screenshots, so it works wherever the UI came from. It can give a verdict, or fix what it can and hand back what's left for a person to decide.</p>
+
+    <p>The point was never to replace review. It was to protect it. When a machine holds the floor, people get to spend their attention on the ceiling. That's the part that needs a designer.</p>
+
+    <p>A design system is supposed to work without a designer in the room. For years that was more aspiration than fact. Now it has to be true, because the room is full of tools that don't know our system unless we teach them.</p>
+
+    <p>The part that surprised me was how it spread. No launch. No deck. Another team found it, used it, and extended it. Tools travel when they fix someone else's pain.</p>
+
+    <p>I still review work. I just review different things now. Less "that's the wrong gray." More "is this the right idea."</p>
+
+    <p>That's a better use of me.</p>
+  </div>
+</section>

@@ -9,7 +9,7 @@
 
       <!-- Blog Posts List -->
       <ul class="space-y-8">
-        {% for blog in site.data.blog %}
+        {% for blog in site.data.blog limit: 3 %}
           <li class="group"> 
             <div class="flex items-baseline gap-2 mb-1">
               <p class="text-xs font-bold uppercase tracking-wider text-gray-400">
