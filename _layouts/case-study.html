@@ -1,0 +1,81 @@
+{% comment %}
+  Case study layout. Scannable top driven by front matter, full story below from the post body.
+  Front matter: eyebrow, title, lede, hero_image, hero_alt, role, year, team, scope,
+  stats [{value, label}], tldr. Body: markdown with the standard ## sections
+  (Context, My role, Key insight, Approach, Outcomes, Reflection).
+{% endcomment %}
+{% include head.html %}
+{% include article-schema.html %}
+{% include breadcrumb-schema.html %}
+{% include navigation.html %}
+{% include breadcrumbs.html %}
+
+<main id="main-content">
+  <article>
+    <header class="max-w-5xl mx-auto px-4 md:px-8 pt-4 pb-10">
+      {% if page.eyebrow %}<p class="text-sm font-semibold uppercase tracking-wider text-gray-600 mb-3">{{ page.eyebrow }}</p>{% endif %}
+      <h1 class="text-3xl md:text-5xl font-black text-gray-900 !leading-tight mb-4 max-w-3xl">{{ page.title }}</h1>
+      {% if page.lede %}<p class="text-xl text-gray-700 max-w-3xl">{{ page.lede }}</p>{% endif %}
+    </header>
+
+    {% if page.hero_image %}
+      <div class="max-w-6xl mx-auto px-4 md:px-8 mb-10">
+        <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt }}" class="w-full aspect-[16/9] object-cover rounded-xl shadow-lg bg-gray-100" width="1600" height="900">
+      </div>
+    {% endif %}
+
+    <div class="max-w-5xl mx-auto px-4 md:px-8">
+      <dl class="grid grid-cols-2 md:grid-cols-4 gap-6 border-y border-gray-200 py-6 mb-10">
+        {% if page.role %}<div><dt class="text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1">Role</dt><dd class="text-gray-900 font-medium">{{ page.role }}</dd></div>{% endif %}
+        {% if page.year %}<div><dt class="text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1">Timeline</dt><dd class="text-gray-900 font-medium">{{ page.year }}</dd></div>{% endif %}
+        {% if page.team %}<div><dt class="text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1">Team</dt><dd class="text-gray-900 font-medium">{{ page.team }}</dd></div>{% endif %}
+        {% if page.scope %}<div><dt class="text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1">Scope</dt><dd class="text-gray-900 font-medium">{{ page.scope }}</dd></div>{% endif %}
+      </dl>
+
+      {% if page.stats %}
+        <section aria-labelledby="impact-heading" class="mb-10">
+          <h2 id="impact-heading" class="sr-only">Impact</h2>
+          <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {% for stat in page.stats %}
+              <li class="bg-green-50 border-l-4 border-green-600 rounded-lg p-5">
+                <p class="text-3xl font-black text-green-700">{{ stat.value }}</p>
+                <p class="text-gray-700 mt-1">{{ stat.label }}</p>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+
+      {% if page.tldr %}
+        <section aria-labelledby="tldr-heading" class="bg-gray-50 rounded-xl p-6 md:p-8 mb-16">
+          <h2 id="tldr-heading" class="text-sm font-semibold uppercase tracking-wider text-gray-600 mb-2">In short</h2>
+          <p class="text-lg text-gray-800">{{ page.tldr }}</p>
+        </section>
+      {% endif %}
+    </div>
+
+    <div class="prose prose-lg max-w-3xl mx-auto px-4 mb-16 prose-headings:font-bold prose-h2:mt-16 prose-img:rounded-lg prose-img:shadow prose-figcaption:text-center">
+      {{ content }}
+    </div>
+
+    {% assign others = site.data.casestudies | where_exp: "c", "c.permalink != page.permalink" | where_exp: "c", "c.coming_soon != true" | where_exp: "c", "c.hidden != true" %}
+    {% assign same = others | where: "company_name", page.company %}
+    {% assign rest = others | where_exp: "c", "c.company_name != page.company" %}
+    {% assign related = same | concat: rest %}
+    <nav aria-labelledby="more-heading" class="max-w-5xl mx-auto px-4 md:px-8 mb-24">
+      <h2 id="more-heading" class="text-sm font-semibold uppercase tracking-wider text-gray-600 mb-4">More work</h2>
+      <ul class="grid sm:grid-cols-3 gap-4">
+        {% for item in related limit: 3 %}
+          <li>
+            <a href="{{ item.permalink | relative_url }}" class="block h-full rounded-lg border border-gray-300 p-4 hover:border-blue-600 hover:shadow transition focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <span class="block text-xs uppercase tracking-wider text-gray-600 mb-1">{{ item.company_name }}</span>
+              <span class="font-bold text-gray-900">{{ item.title }}</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </article>
+</main>
+
+{% include footer.html %}

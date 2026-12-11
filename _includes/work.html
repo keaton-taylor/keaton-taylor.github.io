@@ -10,7 +10,8 @@
     </div>
 
     <div class="grid gap-8 md:gap-24 mb-16">
-      {% for casestudy in site.data.casestudies %}
+      {% assign visible_casestudies = site.data.casestudies | where_exp: "c", "c.hidden != true" %}
+      {% for casestudy in visible_casestudies %}
         <div class="group relative drop-shadow-lg">
           {% if casestudy.coming_soon %}
             <!-- Coming Soon - Not Clickable -->
