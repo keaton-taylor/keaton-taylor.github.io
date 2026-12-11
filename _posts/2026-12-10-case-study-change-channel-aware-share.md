@@ -11,7 +11,7 @@ eyebrow: "Change.org · Supporter Growth"
 lede: "If you came to a petition from a WhatsApp message, you probably want to send it back to WhatsApp. We made that the obvious next step, and it shipped to every Facebook and WhatsApp visitor worldwide."
 hero_image: /assets/images/change/channel-aware-hero.svg
 hero_alt: "The post-sign share step with Share on WhatsApp as the primary button"
-role: Growth Design Lead
+role: Product Designer
 year: "Jul – Oct 2026"
 team: "PM, engineering lead, squad engineers"
 scope: "Post-sign share step, all markets"

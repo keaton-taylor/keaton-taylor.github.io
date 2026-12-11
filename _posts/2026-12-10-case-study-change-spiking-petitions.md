@@ -11,7 +11,7 @@ eyebrow: "Change.org · Supporter Growth"
 lede: "When a petition takes off after a news moment, more people should find it. The hard part was showing it in a way that added signatures instead of pulling them from the petition someone came to sign."
 hero_image: /assets/images/change/spiking-hero.svg
 hero_alt: "A homepage card featuring the petition that's spiking right now"
-role: Growth Design Lead
+role: Product Designer
 year: "Sep – Dec 2026"
 team: "PM, engineering lead, squad engineers"
 scope: "Homepage, post-sign flow, petition page; 8 markets"

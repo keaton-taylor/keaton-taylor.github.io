@@ -11,7 +11,7 @@ eyebrow: "Change.org · Design Systems & Practice"
 lede: "Our squad moved fast, and more of our UI came from engineers and AI tools. I built the systems that kept that speed from turning into drift, and other teams picked them up on their own."
 hero_image: /assets/images/change/spotter-hero.svg
 hero_alt: "A Spotter report flagging issues on a generated screen"
-role: Growth Design Lead
+role: Product Designer
 year: "Jun – Dec 2026"
 team: "Me, with my PM and engineers as first users"
 scope: "Design quality and workflow across the growth team"
