@@ -7,11 +7,11 @@ title: "Launching Casual Games in a Place Nobody Asked for Them (Yet)"
 summary: Integrated casual games into Discord's voice features, boosting engagement and revenue. Overcame platform constraints to launch Activities, paving the way for partner games.
 permalink: /discord-activities.html
 eyebrow: "Discord · Activities"
-lede: "We brought synchronous, casual games to Discord's voice platform, unlocking new revenue, reactivating voice channels and planting the seeds for a developer ecosystem."
+lede: "We took casual games from a pandemic social app to Discord's voice platform, unlocking new revenue, reactivating voice channels and planting the seeds for a developer ecosystem."
 hero_image: /assets/images/discord/Macbook.webp
 hero_alt: "Discord Activities running on desktop"
 role: Product Designer
-year: "2021 onward"
+year: "2020 onward"
 team: "2 PMs, 4 engineers"
 scope: "Voice and video surfaces, desktop, global launch"
 responsibility: Customer interviews, UX research and data, Spec creation, Design prioritization and strategy, Cross-functional alignment
@@ -22,12 +22,27 @@ stats:
     label: "Week-one retention on servers using Activities"
   - value: "35%"
     label: "Activation in the alpha, against a 20% goal"
-tldr: "After Discord acquired our team from Backyard, we had to fit casual games into a platform built for voice and chat, with no real estate and little appetite for complexity. I led the UX from concept through global launch. We phased the rollout to prove engagement, then willingness to pay, and doubled forecast MRR."
+tldr: "After growing Backyard to over 1 million monthly users, our team was acquired by Discord. There, we had to fit casual games into a platform built for voice and chat, with no real estate and little appetite for complexity. I led the UX from concept through global launch. We phased the rollout to prove engagement, then willingness to pay, and doubled forecast MRR."
 ---
 
 ## Context
 
-In 2021, the team from Ubiquity6/Backyard scaled our pandemic social gaming product from alpha to over 1 million monthly active users in just over eight months. Soon after, Discord acquired us, and we were tasked with bringing our casual games into the platform.
+### Where it started: Backyard
+
+Before Discord, I was the first senior design hire at Ubiquity6, working on Backyard, a social casual gaming product for friends who couldn't be together during the pandemic. I worked closely with leadership to define problems, test hypotheses and ship work that grew acquisition and retention. We scaled Backyard from alpha to over 1 million monthly active users in just over eight months.
+
+{% include figure.html src="/assets/images/backyard/backyardlander.webp" alt="The Backyard landing page" caption="The Backyard landing page." %}
+
+<!-- DRAFT: why the open community feature was rolled back is my reading. Keaton to confirm. -->
+Not every bet landed. We launched an open community feature that let anyone play with anyone, and quickly rolled it back. Playing with strangers wasn't what people came for. They came to spend time with friends, and that lesson shaped everything we built at Discord.
+
+{% include figure.html src="/assets/images/backyard/backyardlaptop.webp" alt="Backyard's open community feature on a laptop" caption="The open community feature we launched, then rolled back." %}
+
+{% include figure.html src="/assets/images/backyard/Community Guidelines.webp" alt="The Backyard waiting room with community guidelines" caption="The waiting room between launch and entry." %}
+
+### Joining Discord
+
+In 2021, Discord acquired our team, and we were tasked with bringing our casual games into the platform.
 
 Discord's infrastructure was built for synchronous voice and chat. We saw an opportunity to deepen engagement by layering in lightweight games, but there was no real estate for them, few shared UI patterns and no appetite for complexity. The solution had to feel like Discord: fast, social and invisible until it mattered.
 

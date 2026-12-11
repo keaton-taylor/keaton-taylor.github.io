@@ -23,8 +23,6 @@ stats:
 tldr: "At the start of the pandemic, customers urgently needed a way to sign in without touching a shared kiosk. As both designer and PM, I specced and designed a touchless sign-in using Bluetooth proximity, redesigned the invite flow, and covered the edge cases that make location tech unreliable."
 ---
 
-<!-- TODO(Keaton): add adoption or usage numbers for the stats and Outcomes if you have them. -->
-
 ## Context
 
 Envoy runs visitor and employee sign-in for offices. As the pandemic began, we were flooded with customer requests about safety and hygiene. Employees and cleaning crews needed a touchless, intuitive way to sign in at the Envoy kiosk, and companies wanted preventive measures that didn't slow their offices down.
