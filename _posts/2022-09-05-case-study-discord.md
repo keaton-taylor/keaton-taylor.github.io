@@ -11,7 +11,7 @@ lede: "We took casual games from a pandemic social app to Discord's voice platfo
 hero_image: /assets/images/discord/Macbook.webp
 hero_alt: "Discord Activities running on desktop"
 role: Product Designer
-year: "2020 onward"
+year: "2020 – 2023"
 team: "2 PMs, 4 engineers"
 scope: "Voice and video surfaces, desktop, global launch"
 responsibility: Customer interviews, UX research and data, Spec creation, Design prioritization and strategy, Cross-functional alignment
