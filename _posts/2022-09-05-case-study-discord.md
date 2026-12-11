@@ -10,7 +10,7 @@ eyebrow: "Discord · Activities"
 lede: "We took casual games from a pandemic social app to Discord's voice platform, unlocking new revenue, reactivating voice channels and planting the seeds for a developer ecosystem."
 hero_image: /assets/images/discord/Macbook.webp
 hero_alt: "Discord Activities running on desktop"
-role: Product Designer
+role: Senior Product Designer
 year: "2020 – 2023"
 team: "2 PMs, 4 engineers"
 scope: "Voice and video surfaces, desktop, global launch"

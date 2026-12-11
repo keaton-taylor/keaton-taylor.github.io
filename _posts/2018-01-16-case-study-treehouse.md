@@ -1,6 +1,6 @@
 ---
 layout: case-study
-date: 2017-09-14 16:17:01 -0600
+date: 2019-04-15 16:17:01 -0600
 category: case_study
 company: Treehouse
 title: "Creating a Student-First Culture for Treehouse Techdegree"

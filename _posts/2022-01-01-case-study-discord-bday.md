@@ -10,7 +10,7 @@ eyebrow: "Discord · Activities"
 lede: "Discord's eighth birthday was a chance to show millions of people that Activities existed. We used it to ship the first version of an Activities home we'd wanted since 2021."
 hero_image: "/assets/images/discord/BirthdayConcept - null.webp"
 hero_alt: "Discord's eighth birthday landing page"
-role: Product Designer
+role: Senior Product Designer
 year: "2023"
 team: "1 PM, 2 engineers, product marketing"
 scope: "Desktop and web landing surface, month-long campaign"

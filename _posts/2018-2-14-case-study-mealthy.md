@@ -10,7 +10,7 @@ eyebrow: "Mealthy · Founding designer"
 lede: "As Mealthy's first designer, I built a community-driven recipe platform from zero, hired the team around it, and learned to lead along the way."
 hero_image: https://ktportfolio-cdn.sirv.com/img/m-home-web.png?profile=portfolio
 hero_alt: "The final design of mealthy.com"
-role: Lead Product Designer / Design Manager
+role: Founding Product Designer
 year: "2017"
 team: "2 product designers, 5 engineers"
 scope: "Web, native apps, brand and appliances, 0 to 1"
